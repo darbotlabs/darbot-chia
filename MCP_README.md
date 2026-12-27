@@ -1,5 +1,11 @@
 # Chia MCP Server - Enhanced Hierarchical Architecture
 
+> **Documentation status:** For source-verified setup, current namespaced tool
+> examples, configuration limits, and revision evidence, use the
+> [repository documentation](docs/index.md). This file is retained as the
+> original fork enhancement overview; some installation and request examples
+> below predate the current plugin routing.
+
 This repository contains an enhanced Model Context Protocol (MCP) server implementation for the Chia blockchain, featuring a hierarchical plugin-based architecture that makes Chia blockchain functionality easily accessible to AI models like GitHub Copilot.
 
 ## 🚀 What's New in v2.0
