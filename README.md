@@ -20,6 +20,8 @@ Chia is a modern cryptocurrency built from scratch, designed to be efficient, de
 
 Please check out the [Chia website][link-chia], the [Intro to Chia][link-intro], and [FAQ][link-faq] for information on this project.
 
+This fork also provides the [repository-owned documentation](docs/index.md), including verified setup, architecture, configuration, MCP workflows, and troubleshooting. A [static HTML fallback preview](docs/index.html) is included because the repository has no native documentation renderer.
+
 Python 3.9+ is required. Make sure your default python version is >=3.9 by typing `python3`.
 
 If you are behind a NAT, it can be difficult for peers outside your subnet to reach you when they start up. You can enable [UPnP][link-upnp]
